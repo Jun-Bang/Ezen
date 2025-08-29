@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>HTML TAG의 class 속성과 CSS 클래스 선택자</title>
+        <style>
+            /* 클래스 선택자
+                
+                .클래스이름 { ... }
+            
+            비슷한 애들끼리 묶어서, 특성을 주는것 */
+
+            .big {  /*big이라는 클래스를 갖고있는 객체들에게 이런 설정을 줌*/
+                width: 100px;
+                height: 50px;
+                font-size: 24px;
+            }
+            .small {  /*클래스라는것을 알려주기위해, .small 같이 앞에 마침표를 찍음*/
+                width: 30px;
+                height: 20px;
+                font-size: 7px;
+            }
+            .btn { border-radius: 10px; border: 2px solid black;} /*태두리를 둥굴게 함*/
+            .normal { background-color: silver;} /*보통 글씨는 회색*/
+            .agree { background-color: greenyellow; } /*확인의미로 노란색*/
+            .reset { background-color: gray; } /*되돌리는것*/
+            .alert { background-color: orange; } /*경고표시는 주황색*/
+            .danger { background-color: red; } /*위험은 빨간색으로 표시할것 -> 보통 되돌릴 수 없을 시*/
+        </style>
+    </head>
+    <body>
+        <!-- 다중 선택자, class가 여러개일 경우, 클래스는 한개이상 구현가능, 빈칸으로 클래스 구분 -->
+        <button class="btn normal big">일반</button>
+        <!-- btn, normal, big이라는 클래스들을 구현을 할것 -->
+        <button class="btn agree big">진행</button>
+        <button class="btn reset big">취소</button>
+        <button class="btn alert big">경고</button>
+        <button class="btn danger big">위험</button>
+        <br>
+        <button class="btn normal">일반</button>
+        <button class="btn agree">진행</button>
+        <button class="btn reset">취소</button>
+        <button class="btn alert">경고</button>
+        <button class="btn danger">위험</button>
+        <br>
+        <button class="btn normal small">일반</button>
+        <button class="btn agree small">진행</button>
+        <button class="btn reset small">취소</button>
+        <button class="btn alert small">경고</button>
+        <button class="btn danger small">위험</button>
+
+        <!-- 전부 다 btn(버튼 클래스), 각각 어떤 기능인지, 어떤 사이즈인지 클래스 가져와서 구현 -->
+    </body>
+</html>

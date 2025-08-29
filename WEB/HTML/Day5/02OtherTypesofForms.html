@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <!-- 여기서 euckr로 하면, 받는측에서도 동일한 설정을 해야하니까 그냥 UTF-8 설정 사용 -->
+        <title>Document</title>
+    </head>
+    <body>
+        <!-- action값이 비어있으면, 자기 자신에게 보냄 -->
+        <!-- get으로 보내면 주소(url)에 정보 뜨고, post로 보내면 안보임 -->
+
+        <!-- get방식은 url에 데이터를 문자열로 전송, url 작성 규칙에 url은 ASCII문자를 사용 -->
+        <!-- 한글 데이터는 인코딩되어 전송 -->
+        <!-- get방식은 url에 문자열로 전송하기에, 비번, 중요 정보 등을 전송하면 안됩니다 -->
+
+        <!-- post방식은 요청 본문(body)에 폼 데이터를 포함해서 전송-->
+        <!-- 민감한 정보나, 많은 양의 데이터를 보낼때 사용 -->
+
+        <!-- 받는측에서는 post나 get이나 큰 차이가 없음 -->
+
+        <form action="" method="get">
+            이름 : <input type="text" name="UserName" placeholder="7글자를 넘으면 안됩니다"><br>
+            <!-- placeholder는 입력값에 대한 안내 / 입력이 시작되면 사라짐 -->
+            이름 : <input type="text" name="UserName"><br>
+            비번 : <input type="passwrd" name="PassWd"><br>
+            나이 : <input type="number" name="Age" value="20" min="0" max="200"><br>
+            <!-- 입력하는 칸의 기본값을 20, 최소 0, 최대 200으로 설정, submit시 범위검사 수행 -->
+            <!-- number타입은 숫자만 받음 -->
+            이메일 : <input type="email" name="UserEmail"><br>
+            <!-- 이메일타입은 @가 있는지만 검사 -->
+            <hr>
+
+
+            <input type="date" name=""><br>
+            <!-- 연도, 월, 일 입력가능 -->
+            <input type="time" name=""><br>
+            <!-- 시간 입력 오전/오후, 시, 분 -->
+            <input type="month" name=""><br>
+            <!-- 연도, 월 까지 입력가능 -->
+            <input type="datetime-local" name=""><br>
+            <input type="color" name=""><br>
+            <input type="file" name="">
+            <!-- 로컬 컴퓨터(현재 컴퓨터)에서 파일을 선택해서 업로드하는 버튼 -->
+            <input type="image" src="../Cat.jpg" name="" width="300" height="400"><br>
+            <!-- 이미지에서 어디를 눌렀는가 좌표가 전송됨 / submit까지 알아서 됨 -->
+            <hr>
+
+            <input type="submit" value="전송하기">
+            <input type="reset" value="되돌리기">
+            <input type="button" value="버튼">
+            <hr>
+
+            <button>버튼</button>
+            <!-- form tag 내부에 작성된 button 중 type 속성을 생략하면 기본값이 submit으로 적용됨 -->
+            <!-- 지정을 안하니까 submit을 한다 -->
+
+            <button type="button">타입버튼</button>
+            <!-- 그냥 눌리기만 하는 일반 버튼-->
+
+            <button type="submit">서브밋버튼</button>
+            <!-- submit으로 명시를 했으니까 제출을 함 -->
+
+            <button type="reset">리셋버튼</button>
+            <!-- reset으로 명시를 했으니까 리셋을 함 -->
+
+            <!-- input type="", button type="" 동일한 작동을 함 -->
+        </form>
+        <hr>
+        <button>버튼</button>
+        <!-- 그냥 눌리기만 하는 일반 버튼, form 태그 밖에 있으니까.-->
+    </body>
+</html>

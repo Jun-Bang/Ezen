@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>절대 좌표</title>
+        <style>
+            /* 브라우저 창의 왼쪽 상단이 원점입니다 */
+            /* x축은 오른쪽으로 가면 양의수로 커지고 */
+            /* y축은 아래로 내려가면 양의 수로 커집니다 */
+            div {
+                display: inline-block;
+                border: 3px solid hotpink;
+                width: 100px;
+                height: 100px;
+            }
+            #x {
+                position: absolute;
+                top: 10px;
+                left: 10px;
+                background: yellow;
+                z-index: 10;
+                /* z-index 값이 더 높은 숫자가 위로 올라옴 */
+            }
+            #y {
+                position: absolute;
+                top: 30px;
+                left: 30px;
+                background: greenyellow;
+                z-index: 1;
+            }
+            #z {
+                position: absolute;
+                top: 50px;
+                left: 50px;
+                background: orange;
+                z-index: 5;
+                /* y보다는 위에 있지만, x보다는 아래에 있음 */
+            }
+        </style>
+    </head>
+    <body>
+        <div id="x">x</div>
+        <div id="y">y</div>
+        <div id="z">z</div>
+        
+        <!-- x가 먼저 있었으니까, 밑으로 깔리고 y가 위로 올라옴 -->
+    </body>
+</html>

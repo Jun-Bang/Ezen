@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>가상선택자</title>
+        <style>
+            /* 형제 객체들을 선택 */
+            /* 첫번째 자식 요소 : 형제들중 맏이 */
+            li:first-child{
+                /* 모든 li중, 첫째를 red (ul의 li 첫째, ol의 li첫째) */
+                color: red;
+            }
+            li:last-child{
+                /* 모든 li중, 막내를 green (ul의 li 막내, ol의 li막내) */
+                color: green;
+            }
+            li:nth-child(3){
+                /* 모든 li 중, 특정 순번 요소(3)를 darkorange로 */
+                color: darkorange;
+            }
+            li:nth-child(odd){
+                /* 모든 li 중, 홀수 요소들에게 적용 */
+                background: silver;
+            }
+            li:nth-child(even){
+                /* 모든 li 중, 짝수 요소들에게 적용 */
+                background: skyblue;
+            }
+            ol > li:nth-child(2){
+                color:gold;
+            }
+        </style>
+    </head>
+    <body>
+        <ul>
+            <!-- ul -> unordered list -->
+            <li>1st</li>
+            <li>2nd
+                <ol>
+                    <!-- ol -> ordered list -->
+                    <li>1st</li>
+                    <li>2nd</li>
+                    <li>3rd</li>
+                    <li>4th</li>
+                </ol>
+            </li>
+            <li>3rd</li>
+            <li>4th</li>
+        </ul>
+
+        <style>
+            /* [] 대괄호를 사용하면 option[selected] 옵션의 상태를 selected라고 적용한 것 */
+            /* : 콜론을 사용하면, option:checked 옵션의 상태가 checked/selected로 적용되는 애들 */
+            /* 속성 선택자로 selected에 적용하는 css는 상태변화에 대응 못함 */
+            option[selected]{
+                /* 얘는 그냥 selected라는 속성 선택자로 된 애 배경을 바꿈 */
+                background-color: orange;
+            }
+
+            /* 가상선택자 중 selected에 대응하는 상태이름은 : checked */
+            option:checked{
+                /* :checked라고 해야, 가상선택자로 그때그때 선택되는 애들의 상태에 따라 적용 */
+                color: red;
+            }
+        </style>
+        <hr>
+        <select name="lang">
+            <option value="jv">JAVA</option>
+            <option value="js">JS</option>
+            <option value="ht" selected>HTML</option>
+            <!-- 속성 선택자로 selected에 적용하는 css는 상태변화에 대응 못함 -->
+            <option value="cs">CSS</option>
+            <option value="py">python</option>
+            <option value="sq">SQL</option>
+        </select>
+
+
+        <style>
+            input[type=checkbox]:checked{
+                /* input 태그중, type 속성이 checkbox인 애들중 상태가 checked인 애들에게 적용 */
+                width: 30px;
+                height: 30px;
+                accent-color: lime;
+                cursor: crosshair;
+                /* 넓이 30, 높이 30, 선택되면 색상 라임, 선택된 애들 커서 올리면 마우스 모양 십자모양 */
+            }
+        </style>
+        <hr>
+        <input type="checkbox" name="typeA" value="1">
+        <input type="checkbox" name="typeA" value="2">
+        <input type="checkbox" name="typeA" value="3" checked>
+        <input type="checkbox" name="typeA" value="4">
+        <input type="checkbox" name="typeA" value="5">
+        
+
+        <style>
+            input[type=radio]:checked{
+                /* input 태그중, type 속성이 radio인 애들중 상태가 checked인 애들에게 적용 */
+                width: 20px;
+                height: 20px;
+                accent-color: lime;
+                cursor: pointer;
+                /* 넓이 20, 높이 20, 선택되면 색상 라임, 선택된곳 마우스올리면 모양 손가락으로 누르는 포인터 */
+            }
+        </style>
+        <hr>
+        <input type="radio" name="typeA" value="1">
+        <input type="radio" name="typeA" value="2">
+        <input type="radio" name="typeA" value="3" checked>
+        <input type="radio" name="typeA" value="4">
+        <input type="radio" name="typeA" value="5">
+    </body>
+</html>

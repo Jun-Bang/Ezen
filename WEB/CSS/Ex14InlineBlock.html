@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>박스 모델</title>
+        <!-- 모든 html 모양은 박스/직각 모양으로 존재 -->
+        <!-- margin - 외부여백, padding - 내부여백  -->
+        <style>
+            div{
+                /* div는 줄 모두 차지함, 한 줄 다 잡아먹음 */
+
+                background-color: aquamarine;
+                /* border 내부의 배경색 */
+                border: 10px dotted orangered;
+                /* padding 과 content 를 감싸는 선 */
+                margin: 50px;
+                /* Box A와 Box B 사이의 여백(공간) */
+                padding: 30px;
+                /* Box A라는 content와 border 사이의 여백(공간) */
+                width: 300px;
+                height: 200px;
+                /* content 크기 */
+                /* div A 의 윗 margin이랑 body의 margin이랑 겹침 */
+            }
+
+            div.A{
+                /* 크기 설정 해둿지만, 남는 부분은 그냥 비워둠 */
+                width: 500px;
+                height: 500px;
+            }
+
+            div.B{
+                width: 300px;
+                height: 300px;
+            }
+
+            span{
+                background: deeppink;
+                width: 500px;
+                height: 500px;
+                /* span tag는 contents 크기에 따라서만 확장/축소함 */
+            }
+        </style>
+    </head>
+    <body>
+        <style>
+            div{
+                display: inline-block;
+            }
+        </style>
+        <div class="A">Box A</div>
+        <div class="B">Box B</div>
+        <!-- div 공간 분할 태그
+            가로폭, 세로폭 크기 지정 가능
+            display 속성이 block : block 속성이 있는 객체는
+            한줄에 하나만 위치할 수 있음 
+            block의 크기지정 되는 특성을 가져옴-->
+        
+        <!-- span 공간 분할 태그
+            가로폭, 세로폿 크기를 지정해도 적용되지 않음
+            display 속성이 inline : inline 속성이 있는 객체는
+            크기 조절이 안됨
+            inline의 한 줄로 여러개 넣을 수 있는 특성을 가져옴-->
+
+        <!-- inline-block 속성
+            가로폭, 세로폭 크기가 적용되고, 한줄에 공간이 충분하면,
+            여러 객체를 위치시킬수 있음 , span, div 동일-->
+
+        <style>
+            span{
+                display: inline-block;
+            }
+        </style>
+        
+        <span>span A</span>
+        <span>span B</span>
+        <span>span C</span>
+        <!-- span은 자기를 감싸고 있는 내부 content 크기에만 따라 변형됨 -->
+        <!-- span은 크기를 지정하려고 해도, 적용 안됨 -->
+    </body>
+</html>

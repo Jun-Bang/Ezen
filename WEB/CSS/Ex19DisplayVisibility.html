@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Display 와 Visibility</title>
+        <style>
+            /* 
+                display/visibility
+                visibility : visible;
+                visibility : hidden;    // 일단 전시는 하고 시각적으로만 안보이게
+                display : none;         // 보이지도 않고, 그 객체가 차지해야할 자리가 사라짐
+            */
+
+            div{
+                display: inline-block;
+                width: 100px;
+                height: 100px;
+                background-color: aqua;
+            }
+            #B:hover{
+                visibility: hidden;
+            }
+            #A:hover{
+                display: none;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="A">A</div>
+        <div id="B">B</div>
+        <div id="C">C</div>
+    </body>
+</html>

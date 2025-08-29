@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>상대 좌표</title>
+        <style>
+            /* 원래 있어야하는 좌표에서 상대좌표로 이동하기 */
+            div {
+                display: inline-block;
+                position: relative;
+                border: 3px solid hotpink;
+                width: 100px;
+                height: 100px;
+            }
+
+            #x {
+                background: yellow;
+            }
+            #y {
+                background: greenyellow;
+            }
+            #z {
+                background: orange;
+            }
+
+            #x:active {
+                background: orange;
+            }
+            #y:active {
+                background: lime;
+            }
+            #z:active {
+                background: orangered;
+            }
+
+            /*
+            div:hover{
+                top: 10px;
+                left : 10px;
+                
+            }
+            */
+            div:hover{
+                bottom: 10px;
+                right: 10px;
+                /* div 객체에 마우스가 올라가면, 10px, 10px 움직이게 하시오 */
+            }
+
+        </style>
+    </head>
+    <body>
+        <div id="x">x</div>
+        <div id="y">y</div>
+        <div id="z">z</div>
+    </body>
+</html>

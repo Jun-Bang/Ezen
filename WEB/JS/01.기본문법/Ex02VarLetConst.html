@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>변수</title>
+    </head>
+    <body>
+        <script>
+            // 변수 선언 키워드 var
+            var x;      // 선언
+            var y;      // 초기화 하지 않음
+            console.log(x); // 초기화 되어있지 않은 상태 : undefined / 변수는 있는데 가르키고 있는 내용 없음
+            y = 10;     // 변수에 값을 대입 / 값을 초기화 했음 / 뭔가를 가르키고있음
+            console.log(y); // 초기화 되어 값 출력
+            // console.log(z); // 선언되어있지 않아 오류 발생
+            y = "hello";    // 변수 y는 "hello"를 가르키고 있음
+            console.log(y);
+            // null : 변수가 어떤것도 가르키고 있지 않음
+
+            y = null;
+            console.log(y);
+
+            y = "null"; // 문자열 "null"을 가르키고 있음
+            console.log(y);
+
+            x = "ezen"; console.log(x); x = 1; console.log(x); // ; 세미콜론만 넣으면, 한 줄에 다 작성 가능
+
+            x = 3.14;
+            console.log(x);
+
+            x = 'ezen';
+            console.log(x);
+
+            x = 'ezen "it" ac'
+            console.log(x);
+
+            x = "ezen 'it' ac";
+            console.log(x);
+
+            x = null;
+            console.log(x);
+
+            var x = 'hello';
+            console.log(x);
+            // var를 사용한 재선언이 가능합니다
+            // let : 재선언 할 수 없는 선언 키워드
+            let i = 10;
+            console.log(i);
+            // let i = 'hello'; // let을 이용해서 선언하는게 안됨
+            i = 'hello'; // 값을 바꾸는 재할당은 됨
+            console.log(i);
+
+            // const : 재할당 할 수 없는 선언 키워드 / 선언과 동시에 초기화
+            const PI = 3.14;
+            console.log(PI);
+            //PI = 3.141592;    // const로 선언한 변수의 값은 변경할 수 없음
+        </script>
+    </body>
+</html>

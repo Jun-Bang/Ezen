@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>로그인 폼</title>
+    </head>
+    <body>
+        <!-- 웹페이지를 통해 사용자 입력을 받는걸 폼/웹폼 이라고 한다 -->
+        <h3>로그인 폼</h3>
+        <hr>
+
+        <!-- 포커스/블러 (커서를 ID박스를 누르면 박스가 두꺼워짐/다른곳 누르면 해제됨) -->
+        <!-- action, method (get)필요 -->
+        <!-- action 속성 : 데이터를 전송할 대상 주소 -->
+        <!-- method 속성 : 데이터를 전송하는 방식을 명시-->
+
+
+        <!-- get -> 가져옴, post -> 등록 -->
+        <!-- delete -> 삭제. push -> 수정 -->
+
+        <!-- input tag가 form tag 안에 있어야함 -->
+        <form name="loginForm" method="get">
+            <!-- from 태그 내부에 작성되는 input 태그는 반드시 name 속성을 작성해야 합니다 -->
+            <!-- name 속성을 빼먹는 데이터는, 데이터베이스에 누락됨 -->
+            <!-- name="user_name" 으로 전송했다면, 받는곳 에서도 user_name 으로 받아야함 -->
+            <!-- 중복된 name속성은, 보내지긴함 -->
+            사용자 ID : <input type="text" size="15" name="user_name" vlaue=""><br>
+            비밀번호 : <input type="password" size="15" name="password" vlaue="">
+                      <input type="submit" value="로그인">
+        </form>
+
+        <form action="https://search.naver.com/search.naver">
+            <input type="text" name="query"><br>
+            <!-- text -> 텍스트 입력창 만들어서, query라는 name태그 달아서 전송 -->
+            <input type="submit" value="네이버에 전송하기">
+            <!-- submit으로 전송할 곳 만들어서, value로 전송하기 라는 이름의 버튼 생성 -->
+        </form>
+
+        <!-- action -> 대상을 받을 주소 > 구글 URL -->
+        <!-- 받을곳이랑(서버) 내가 보내는곳이랑 (action) 동일하게 설정해야함 -->
+        <!-- form method 속성의 기본값은 get -->
+        <!-- https://www.google.com/search?q=python -->
+        <form action="https://www.google.com/search">
+            <input type="text" name="q"><br>
+            <!-- 얘만 있어도 작동은 하는데 -->
+            <input type="submit" value="구글에 전송하기">
+            <!-- 이것도 만들어서 따로 버튼을 생성함 -->
+        </form>
+
+        <form action="https://search.daum.net/search" method="get">
+            <input type="text" name="q"><br>
+            <input type="submit" value="다음에 전송하기">
+        </form>
+    </body>
+</html>

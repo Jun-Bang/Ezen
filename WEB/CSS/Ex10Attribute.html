@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>속성 선택자</title>
+        <style>
+            /* 속성 선택자 */
+            /* [속성이름] -> 해당 속성을 갖는 모든 객체 */
+            [type] {  /*모든 type 속성을 갖고있는 객체에 적용*/
+                font-size: 24px;
+            }
+            /* [속성이름=속성값] -> 해당 속성이 있고, 속성의 값이 지정된 값인 객체 */
+            [type=submit]{  /*input, button 태그의 type 속성이 submit라서 둘 다 적용됨*/
+                color: aqua;
+            }
+            [type=reset]{
+                color: orange;
+            }
+            /* 복합선택자에 속성선택자도 사용할 수 있습니다 */
+            button[type=submit]{  /*button이라는 태그선택자의 type 속성이 submit인 객체에 적용*/
+                color: lime;
+            }
+        </style>
+    </head>
+    <body>
+        텍스트 : <input type="text" name="message"><br>
+        숫자 : <input type="number" name="age"><br>
+        인풋버튼 : <input type="button" value="버튼"><br>
+        서브밋버튼 : <input type="submit" value="전송"><br>
+        리셋버튼 : <input type="reset" value="취소"><br>
+        서브밋버튼 : <button type="submit">전송버튼</button><br>
+        문단 : <p myattr="ezen">임의의 속성을 가진 태그</p>
+
+
+        <style>
+            /* 속성에 checked가 작성되어 있는 객체 */
+            [checked] {
+                accent-color: red;
+                /* accent-color : 강조 */
+            }
+
+            /* 가상 선택자 */
+            /* input 태그의 type의 속성이 checkbox인곳의 상태가 checked라면 orange색을 주세요 */
+            /* AND, 콜론 붙이기 */
+            input[type=checkbox]:checked {
+                accent-color: orange;
+            }
+        </style>
+        <input type="checkbox" name="d1" value="1">
+        <input type="checkbox" name="d1" value="2" checked>
+        <input type="checkbox" name="d1" value="3">
+        
+        
+        <hr>
+        <style>
+            /* 속성의 값을 문자열로 처리하기 */
+
+            /* 특정 문자열로 "시작" 하는것을 체크 href^="특정 문자" */
+            a[href^="http"] {
+                color: hotpink;
+            }
+            a[href^="https"] {
+                color: greenyellow;
+            }
+
+            /* 특정 문자열을 "포함" 하는것을 체크 href*="특정 문자" */
+            a[href*="google"] {
+                background-color: aquamarine;
+            }
+
+            /* 특정 문자열로 "종료" 하는것을 체크 href$="특정 문자" */
+            a[href$=".html"] {
+                text-decoration: none;
+                /* 밑줄을 삭제해줌 */
+            }
+            
+        </style>
+
+        <a href="http://www.google.com">구글로 이동</a><br>
+        <a href="https://www.naver.com">네이버로 이동</a><br>
+        
+        <a href="Ex01.html">Ex01.html</a><br>
+        <a href="Ex02.html">Ex02.html</a><br>
+        
+
+        <style>
+            /* 특정 단어로 검색 : 빈칸으로 구분되는 문자열*/
+
+            /*
+            [class="cancel"] {
+                // 얘는 단어 전체가 완전하게 cancel인 속성을 찾는것
+                background-color: gold;
+            }
+            */
+
+            [class~="cancel"] { 
+                /* cancel이라는 단어가 포함되어있는 케이스는 공백을 사용한 버튼만 적용됨 */
+                background-color: brown;
+            }
+
+            [class|="btn"] {
+                /* 특정 단어로 검색 (단어 뒤에 -로 구분되며, 그 특정 단어로 시작) */
+                background-color: gold;
+            }
+
+        </style>
+
+        <button class="btn cancel big">버튼입니다</button>
+        <!-- 공백이 있으니까 각각 단어가 인식됨 -->
+        <button class="btn_cancel_big">버튼입니다</button>
+        <!-- _ 언더바 있어서 인식 안될것 -->
+        <button class="btn-cancel-big">버튼입니다</button>
+        <!-- - 대쉬 있어서 인식 안될것, |= 사용하면 되긴 함 -->
+         
+    </body>
+</html>

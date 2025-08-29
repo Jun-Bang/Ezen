@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>입력 폼 연습</title>
+    </head>
+
+    <body>
+        <!-- form으로 -->
+        <form action="" method="get">
+            <table border="1" width="500" align="center">
+                <tr>
+                    <td width="150">
+                        아이디
+                    </td>
+                    <td>
+                        <input type="text" name="id" placeholder="영문자만 입력하세요">
+                    </td>
+                </tr>
+                <tr>
+                    <td width="150">
+                        이름
+                    </td>
+                    <td>
+                        <input type="text" name="name" value="홍길동">
+                    </td>
+                </tr>
+                <tr>
+                    <td width="150">
+                        비밀번호
+                    </td>
+                    <td>
+                        <input type="password" name="password">
+                    </td>
+                </tr>
+                <tr>
+                    <td width="150">
+                        취미
+                    </td>
+                    <td>
+                        <input type="checkbox" name="hb" value="1">낚시
+                        <input type="checkbox" name="hb" value="2" checked>요리
+                        <input type="checkbox" name="hb" value="3" checked>게임
+                    </td>
+                </tr>
+                <tr>
+                    <td width="150">
+                        성별
+                    </td>
+                    <td>
+                        <input type="radio" name="g" value="M">남자
+                        <input type="radio" name="g" value="F">여자
+                        <input type="radio" name="g" value="N" checked>비공개
+                    </td>
+                </tr>
+                <tr>
+                    <td width="150">
+                        혼인여부
+                    </td>
+                    <td>
+                        <input type="radio" name="m" value="X" checked>미혼
+                        <input type="radio" name="m" value="O">결혼
+                        <input type="radio" name="m" value="R">재혼
+                        <input type="radio" name="m" value="N">비공개
+                    </td>
+                </tr>
+                <!-- radio, checkbox 는 name이랑 value가 필요 -->
+                <tr>
+                    <td width="150">
+                        거주지역
+                    </td>
+                    <td>
+                        <select name="area">
+                            <option value="01">전주</option>
+                            <option value="02">군산</option>
+                            <option value="03" selected>익산</option>
+                        </select>
+                        <!-- select option은 select에 name, option에 value가 있어야함 -->
+                    </td>
+                </tr>
+                <tr>
+                    <td width="150">
+                        자기소개
+                    </td>
+                    <td>
+                        <textarea rows="10" cols="40" value="">안녕하세요.
+
+
+
+        또 안녕하세요??</textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td width="150">
+                        첨부파일
+                    </td>
+                    <td>
+                        <input type="file" name="">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="가입하기">
+                        <input type="reset" value="되돌리기">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>

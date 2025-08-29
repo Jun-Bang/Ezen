@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>절대 좌표 실습</title>
+        <style>
+            img {
+                width: 200px;
+                height: 200px;
+            }
+            div.Card{
+                position: absolute;
+            }
+            div > p {
+                display: inline-block;
+                position: absolute;
+                background-color: aliceblue;
+                color: skyblue;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>Merry Christmas!!!!</h3>
+        <hr>
+        <p>예수님이 탄생하셨습니다</p>
+        
+        <br><br><br>
+        Merry Christmas!
+        <br>
+
+        <div class="Card">
+            <img src="./christmastree.png" alt="크리스마스 트리 이미지">
+            <p style="left: 50px; top: 30px;">M</p>
+            <p style="left: 100px; top: 0px;">E</p>
+            <p style="left: 100px; top: 80px;">R</p>
+            <p style="left: 150px; top: 110px;">R</p>
+            <p style="left: 30px; top: 130px;">Y</p>
+            <!-- div 태그로 모두 다 묶어뒀으니까, div에서의 좌표를 설정하면 되고, 같이 움직임-->
+        </div>
+        
+    </body>
+</html>

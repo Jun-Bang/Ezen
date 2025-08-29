@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>CSS 선택자 : 다중 선택자 : 복합 선택자</title>
+        <style>
+            /* 다중 선택자
+                선택자, 선택자, 선택자 ... 선택자 { ... } */
+            p, button, span { color: red; }
+            /* p, button, span 모두에 이 선택자를 적용하겠다 */
+
+            p, div { background-color: aqua;}
+            button, .MyClass { font-size: 24px;}
+            /* 쉼표로 선택자 여러개를 공통으로 하겠다 (OR) */
+            
+        </style>
+    </head>
+    <body>
+        <p>이것은 문단입니다</p
+        <button>이것은 버튼입니다</button><br>
+        <span class="MyClass">이것은 공간분할 span 태그입니다</span><span>span</span>
+        <div>이것은 공간분할 div 태그입니다</div><div>div</div>
+        <style>
+            /* 복합 선택자
+               -나열된 선택자가 모두 해당되는 객체를 선택
+                선택자선택자선택자 { ... } */
+
+            /* 나열된 모든 내용이 AND로 모두 선택된경우 적용 */
+
+            button.btn { color: blue; }
+            /* 태그가 button이고, 클래스가 btn인것*/
+            .btn.alert { background-color: beige; }
+            /* 클래스가 btn이고, 클래스가 alert인것 */
+        </style>
+        <button class="btn normal">버튼</button>
+        <!-- button인데 클래스가 btn, normal인것 -->
+        <button class="btn alert">버튼</button>
+        <button class="big">버튼</button>
+        <button>버튼</button>
+
+        <input type="button" value="input버튼" class="btn">
+        <!-- input인데 class가 btn인것 -->
+        <input type="button" value="input버튼" class="big">
+    </body>
+</html>
+
+
+<!--
+                div{
+                    color: red !important;
+                    // 속성 값 옆에 작성하면, 우선순위가 가장 높게 부여됨
+                }
+                
+                div{
+                    <p style="color : red;">Contents</p>
+                    // 인라인 선언: 1000점 -> !important 아니면, 덮을 수 없음
+                }
+                
+                #name{
+                    color: red;
+                    // id 선택자: 100점
+                }
+
+                .name{
+                    color: red;
+                    // class 선택자: 10점
+                }
+                
+                p{
+                    color: red;
+                    // 태그 선택자: 1점
+                }
+                
+                *{
+                    color: red;
+                    // 전체 선택자: 0점
+                }
+
+                :not(p){
+                    color: red;
+                    // 부정 선택자: 0점
+                }
+
+                !important > 인라인 선언 > id선택자 > class선택자 > 태그 선택자 > 전체 선택자 > 부정 선택자
+-->

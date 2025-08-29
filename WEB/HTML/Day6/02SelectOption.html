@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <title>select option</title>
+    </head>
+    <body>
+        <form action="" method="get">
+            <select name="addr">
+                <!-- input tag는 name이 반드시 있어야함, value는 작성하면 기본값으로, 안하면 빈 값 -->
+                <!-- select 에다가 name에 주소, 라고 말 하고, 옵션을 내가 정해둠 -->
+                <!-- 전주,익산 저런거는 그냥 보여주는 값, 실제로 전송되는 값은 value 값 -> 01, 02 ... -->
+                <option value="01">전주시</option>
+                <option value="02">익산시</option>
+                <option value="03" selected>정읍시</option>
+                <!-- selected 속성으로, 정읍시 를 기본 옵션으로 설정 --> 
+                <!-- option의 selected 속성은 하나밖에 설정 못함 -->
+                <option value="04">김제시</option>
+            </select>
+        </form>
+    </body>
+</html>
